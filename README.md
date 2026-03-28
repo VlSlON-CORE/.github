@@ -50,9 +50,9 @@ V-Core was designed from the ground up for the **self-taught security researcher
 ```
 ┌─────────────────────────────────────────────────────────────────────────┐
 │                                                                         │
-│   LIGHTWEIGHT   ·   MODULAR   ·   PORTABLE   ·   PRECISE               │
+│   LIGHTWEIGHT   ·   MODULAR   ·   PORTABLE   ·   PRECISE                │
 │                                                                         │
-│   Built for Termux. Hardened for Kali. Ready for the field.            │
+│   Built for Termux. Hardened for Kali. Ready for the field.             │
 │                                                                         │
 └─────────────────────────────────────────────────────────────────────────┘
 ```
@@ -153,7 +153,7 @@ The true power of V-Core lies in the **synergy between its modules**. Each tool 
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│                    V - C O R E   O P E R A T I O N A L   F L O W          │
+│                    V - C O R E   O P E R A T I O N A L   F L O W            │
 └─────────────────────────────────────────────────────────────────────────────┘
 
   PHASE 1 — PERIMETER MAPPING                   [ V-RADAR ]
@@ -175,7 +175,7 @@ The true power of V-Core lies in the **synergy between its modules**. Each tool 
          │
          │  Attack surface mapped.
          ▼
-  PHASE 3 — [FUTURE MODULES]                    [ V-CORE+ ]
+  PHASE 3 — [FUTURE MODULES]               [ VISION-CORE+ ]
   ─────────────────────────────────────────────────────────
   ► Automated exploitation assistance
   ► Credential surface analysis
@@ -194,12 +194,12 @@ V-Core is organized under the **`VlSlON-CORE`** GitHub organization. Every tool 
 
 | Repository | Role | Status |
 |---|---|---|
-| [`V-Core-Labs/VISION-CORE`](https://github.com/V-Core-Labs/VISION-CORE) | 🏠 Parent hub — documentation & ecosystem overview | `Active` |
-| [`V-Core-Labs/V-Radar`](https://github.com/V-Core-Labs/V-Radar) | 📡 SIGINT & Host Discovery | `Active` |
-| [`V-Core-Labs/V-Sonar`](https://github.com/V-Core-Labs/V-Sonar) | 🔊 Port Scanner & Banner Grabber | `Active` |
-| `V-Core-Labs/V-Ghost` *(coming soon)* | 👻 Red Team Automation & Payload Staging | `Planned` |
-| `V-Core-Labs/V-Trace` *(coming soon)* | 🔍 Automated OSINT & Recon Scripts | `Planned` |
-| `V-Core-Labs/V-Wave` *(coming soon)* | 📶 Signal Exploitation & RF Analysis | `Planned` |
+| [`VlSlON-CORE/VISION-CORE`](https://github.com/VlSlON-CORE/VISION-CORE) | 🏠 Parent hub — documentation & ecosystem overview | `Active` |
+| [`VlSlON-CORE/V-Radar`](https://github.com/VlSlON-CORE/V-Radar) | 📡 SIGINT & Host Discovery | `Active` |
+| [`VlSlON-CORE/V-Sonar`](https://github.com/VlSlON-CORE/V-Sonar) | 🔊 Port Scanner & Banner Grabber | `Active` |
+| `VlSlON-CORE/V-Ghost` *(coming soon)* | 👻 Red Team Automation & Payload Staging | `Planned` |
+| `VlSlON-CORE/V-Trace` *(coming soon)* | 🔍 Automated OSINT & Recon Scripts | `Planned` |
+| `VlSlON-CORE/V-Wave` *(coming soon)* | 📶 Signal Exploitation & RF Analysis | `Planned` |
 
 > Each repository includes its own `README.md`, `requirements.txt`, and usage documentation. Clone only what you need.
 
@@ -221,11 +221,11 @@ pkg update && pkg install python
 pip install colorama PySocks
 
 # Clone a specific module
-git clone https://github.com/V-Core-Labs/V-Radar.git
-git clone https://github.com/V-Core-Labs/V-Sonar.git
+git clone https://github.com/VlSlON-CORE/V-Radar.git
+git clone https://github.com/VlSlON-CORE/V-Sonar.git
 
 # Or clone the entire ecosystem (sparse checkout)
-git clone https://github.com/V-Core-Labs/VISION-CORE.git
+git clone https://github.com/VlSlON-CORE/VISION-CORE.git
 ```
 
 <br/>
@@ -245,7 +245,7 @@ V-Core is an **actively expanding ecosystem.** The current release establishes t
 [2026+      ]  ░░░░░░░░░░░░░░░░░░░░  V-Core+   ·  Unified CLI orchestration layer
 ```
 
-> Follow the organization at **[github.com/V-Core-Labs](https://github.com/V-Core-Labs)** to get notified on new releases.
+> Follow the organization at **[github.com/VlSlON-CORE](https://github.com/VlSlON-CORE)** to get notified on new releases.
 
 <br/>
 
@@ -270,27 +270,27 @@ Please ensure your code is clean, commented, and tested on both **Linux** and **
 
 ```
 ╔══════════════════════════════════════════════════════════════════════════════╗
-║                          ⚠   IMPORTANT NOTICE   ⚠                          ║
+║                          ⚠   IMPORTANT NOTICE   ⚠                           ║
 ╠══════════════════════════════════════════════════════════════════════════════╣
 ║                                                                              ║
-║   All tools within the VISION-CORE ecosystem are developed strictly for:    ║
+║   All tools within the VISION-CORE ecosystem are developed strictly for:     ║
 ║                                                                              ║
 ║     ✔  Authorized penetration testing and red team engagements              ║
 ║     ✔  Personal network auditing and security research                      ║
 ║     ✔  Educational purposes and cybersecurity skill development             ║
 ║                                                                              ║
 ║   Using these tools against systems you do not own or have explicit          ║
-║   written authorization to test is ILLEGAL under computer crime laws        ║
-║   in most jurisdictions, including but not limited to:                      ║
+║   written authorization to test is ILLEGAL under computer crime laws         ║
+║   in most jurisdictions, including but not limited to:                       ║
 ║                                                                              ║
-║     ✖  The Computer Fraud and Abuse Act (CFAA) — United States             ║
-║     ✖  The Computer Misuse Act (CMA) — United Kingdom                      ║
+║     ✖  The Computer Fraud and Abuse Act (CFAA) — United States              ║
+║     ✖  The Computer Misuse Act (CMA) — United Kingdom                       ║
 ║     ✖  The IT Act, 2000 — India                                             ║
 ║     ✖  Equivalent legislation in your jurisdiction                          ║
-║                                                                              ║
+║                                                                             ║
 ║   The authors and contributors of V-Core assume NO liability for any        ║
 ║   misuse, damage, or legal consequences arising from use of these tools.    ║
-║                                                                              ║
+║                                                                             ║
 ║   By using any V-Core tool, you confirm that you have obtained all          ║
 ║   necessary permissions and accept full responsibility for your actions.    ║
 ║                                                                              ║
@@ -314,7 +314,7 @@ See [`LICENSE`](./LICENSE) for full terms.
 
 ```
   ╔══════════════════════════════════════════════════╗
-  ║   V I S I O N - C O R E   ·   VISION-CORE       ║
+  ║   V I S I O N - C O R E   ·   VISION-CORE        ║
   ║   Built in the field. Sharpened by necessity.    ║
   ╚══════════════════════════════════════════════════╝
 ```
